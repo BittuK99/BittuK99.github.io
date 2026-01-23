@@ -3,41 +3,30 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Bittu Kumar — Kernel Methods, Optimization, Theoretical ML" />
   <title>Bittu Kumar | Home</title>
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 
 <body>
-  <!-- Shared Navbar -->
   <header class="nav">
     <div class="container">
       <div class="nav-inner">
-        <div class="brand">
-          <span class="brand-dot"></span>
-          <!-- EDIT: Displayed name -->
-          <span>Bittu Kumar</span>
-        </div>
-        <nav class="nav-links" aria-label="Primary">
+        <div class="brand"><span class="brand-dot"></span><span>Bittu Kumar</span></div>
+        <nav class="nav-links">
           <a class="active" href="index.html">Home</a>
-          <a href="about.html">About</a>
-          <a href="research.html">Research</a>
-          <a href="publications.html">Publications</a>
-          <a href="teaching.html">Teaching</a>
+          <a href="research.html">Research + Publications</a>
+          <a href="teaching.html">Teaching + Notes</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="container">
-    <!-- Page header -->
-    <div class="card page-head">
-      <h1 class="h-title">Bittu Kumar</h1>
-      <!-- EDIT: One-line identity -->
-      <p class="h-sub">
+    <div class="card head">
+      <h1>Bittu Kumar</h1>
+      <p class="sub">
         Kernel methods · Optimization · Theoretical machine learning (RKHS/RKBS, generalization, scalable algorithms)
       </p>
-
       <div class="badges">
         <span class="badge">Kernel Methods</span>
         <span class="badge">Optimization</span>
@@ -46,84 +35,45 @@
       </div>
     </div>
 
-    <!-- Hero grid -->
-    <div class="hero-grid">
-      <!-- Left: summary -->
-      <div class="card soft section">
+    <div class="grid">
+      <div class="card section">
         <div class="profile">
-          <!-- EDIT: Put your photo here: assets/profile.jpg -->
           <img src="assets/profile.jpg" alt="Bittu Kumar photo" />
           <div>
-            <p class="name">Bittu Kumar</p>
-            <!-- EDIT: Affiliation -->
-            <p class="meta">Ph.D. Research Scholar · CMInDS, IIT Bombay</p>
+            <div style="font-weight:900;">Ph.D. Research Scholar</div>
+            <div style="color:var(--muted);">CMInDS, IIT Bombay</div>
           </div>
         </div>
 
         <div class="actions">
-          <!-- EDIT: Replace email -->
+          <!-- EDIT: Add your email -->
           <a class="btn primary" href="mailto:your.email@domain.com">Email</a>
           <a class="btn" href="https://github.com/BittuK99" target="_blank" rel="noopener">GitHub</a>
           <!-- EDIT: Add later -->
-          <a class="btn" href="#" title="Replace # with your CV link">CV <small>(add later)</small></a>
-          <a class="btn" href="#" title="Replace # with your Scholar link">Scholar <small>(add later)</small></a>
+          <a class="btn" href="#">CV</a>
+          <a class="btn" href="#">Scholar</a>
         </div>
 
-        <!-- EDIT: Short 3–4 line intro -->
-        <p style="margin-top:14px; color: var(--muted);">
-          I work on kernel methods and optimization for machine learning, with an emphasis on clean theory and
-          implementable algorithms. I’m especially interested in how spectral structure and functional analysis
-          shape convergence and generalization.
-        </p>
-      </div>
-
-      <!-- Right: navigation cards -->
-      <div class="card soft section">
-        <h2>Explore</h2>
-        <p>Separate pages for clarity (and sanity).</p>
-
-        <div style="margin-top:12px;" class="grid-2">
-          <a class="feature" href="about.html">
-            <p class="title">About</p>
-            <p class="desc">Bio, interests, and links.</p>
-          </a>
-          <a class="feature" href="research.html">
-            <p class="title">Research</p>
-            <p class="desc">Themes, directions, and focus areas.</p>
-          </a>
-          <a class="feature" href="publications.html">
-            <p class="title">Publications</p>
-            <p class="desc">Papers & preprints (soon™).</p>
-          </a>
-          <a class="feature" href="teaching.html">
-            <p class="title">Teaching</p>
-            <p class="desc">TA roles & resources.</p>
-          </a>
+        <div style="margin-top:14px; color:var(--muted);">
+          <b style="color:var(--text);">About:</b>
+          I work on kernel methods and optimization for machine learning, with a focus on theory-driven algorithm design.
+          I’m especially interested in spectral structure in kernel learning, scalable approximations (Nyström/sketching),
+          and provable convergence/generalization.
         </div>
       </div>
-    </div>
 
-    <!-- Two fancy sections -->
-    <div class="grid-2" style="margin-top:14px;">
-      <div class="card soft section">
-        <h2>Current interests</h2>
-        <!-- EDIT: Replace bullets -->
+      <div class="card section">
+        <h2>Quick navigation</h2>
         <ul class="list">
-          <li>Preconditioning and acceleration for large-scale kernel learning.</li>
-          <li>RKHS/RKBS views of optimization dynamics and implicit bias.</li>
-          <li>Randomized approximations (Nyström / Lanczos / sketching) with guarantees.</li>
+          <li><a href="research.html"><b>Research + Publications</b></a> — research themes and paper list.</li>
+          <li><a href="teaching.html"><b>Teaching + Notes</b></a> — TA roles and my study notes.</li>
         </ul>
-      </div>
 
-      <div class="card soft section">
-        <h2>Quick note</h2>
-        <p>
-          This site is intentionally minimal, readable, and paper-like.
-          I’ll keep adding details as my work gets published (and survives reviewer #2).
-        </p>
+        <div style="margin-top:12px; color:var(--muted);">
+          This site is intentionally simple and clean. I update it whenever there is something worth showing 🙂
+        </div>
       </div>
     </div>
-
   </main>
 
   <footer class="footer">
