@@ -6,16 +6,11 @@
   <title>Bittu Kumar | Research</title>
   <link rel="stylesheet" href="assets/style.css" />
 </head>
-
 <body>
   <header class="nav">
     <div class="container">
       <div class="nav-inner">
-        <div class="brand">
-          <span class="brand-dot"></span>
-          <span>Bittu Kumar</span>
-        </div>
-
+        <div class="brand"><span class="brand-dot"></span><span>Bittu Kumar</span></div>
         <nav class="nav-links" aria-label="Primary">
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
@@ -28,50 +23,48 @@
   </header>
 
   <main class="container">
-    <div class="card header">
+    <div class="card page-head">
       <h1 class="h-title">Research</h1>
-      <p class="h-sub">
-        Kernel methods, optimization, and theory — with a bias toward results that survive contact with reality.
-      </p>
+      <p class="h-sub">Themes and directions in kernel methods, optimization, and learning theory.</p>
     </div>
 
     <div class="card section">
       <h2>Research themes</h2>
       <div class="grid-2" style="margin-top:12px;">
-        <div class="pub">
-          <div class="title">Kernel methods & representation</div>
-          <div class="venue">RKHS/RKBS viewpoints on inductive bias, interpolation, and function space geometry.</div>
+        <div class="feature">
+          <p class="title">Kernel methods & representation</p>
+          <p class="desc">RKHS/RKBS viewpoints on inductive bias, interpolation, and function space geometry.</p>
         </div>
-        <div class="pub">
-          <div class="title">Optimization for learning</div>
-          <div class="venue">First-order methods, rates, and how preconditioning changes the story.</div>
+        <div class="feature">
+          <p class="title">Optimization for learning</p>
+          <p class="desc">First-order methods, rates, and how preconditioning changes the story.</p>
         </div>
-        <div class="pub">
-          <div class="title">Scalable kernel learning</div>
-          <div class="venue">Nyström / sketching / spectral approximations with theory-backed guarantees.</div>
+        <div class="feature">
+          <p class="title">Scalable kernel learning</p>
+          <p class="desc">Nyström / Lanczos / sketching approaches for large-scale kernel systems.</p>
         </div>
-        <div class="pub">
-          <div class="title">Learning theory</div>
-          <div class="venue">Generalization, stability, implicit regularization, and algorithm-dependent bounds.</div>
+        <div class="feature">
+          <p class="title">Learning theory</p>
+          <p class="desc">Generalization, stability, implicit regularization, and algorithm-dependent bounds.</p>
         </div>
       </div>
 
       <div class="badges">
         <span class="badge">Nyström</span>
         <span class="badge">Preconditioning</span>
-        <span class="badge">Spectral Analysis</span>
+        <span class="badge">Spectral methods</span>
         <span class="badge">Generalization</span>
       </div>
     </div>
 
-    <div class="card section" style="margin-top:14px;">
+    <div class="card soft section" style="margin-top:14px;">
       <h2>Current directions</h2>
-      <!-- EDIT: Replace with your current 3–6 directions -->
+      <!-- EDIT: Replace with your true directions -->
       <ul class="list">
-        <li>Preconditioned optimization for kernel objectives (rates + practical implementations).</li>
-        <li>RKBS/sip-RKBS formulations and computable updates (avoiding unnecessary machinery where possible).</li>
-        <li>Randomized approximations (Nyström / Lanczos) and their effect on conditioning.</li>
-        <li>Bridging theory with large-scale experiments for kernel learning.</li>
+        <li>Preconditioned optimization for kernel objectives: convergence + implementable updates.</li>
+        <li>How spectral structure controls conditioning and optimization dynamics in kernel learning.</li>
+        <li>Randomized approximations and their effect on statistical + computational tradeoffs.</li>
+        <li>RKBS/sip-RKBS formulations with practical computation.</li>
       </ul>
     </div>
   </main>
