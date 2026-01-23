@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bittu Kumar | Teaching</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+
+<body>
+  <header class="nav">
+    <div class="container">
+      <div class="nav-inner">
+        <div class="brand">
+          <span class="brand-dot"></span>
+          <span>Bittu Kumar</span>
+        </div>
+
+        <nav class="nav-links" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="research.html">Research</a>
+          <a href="publications.html">Publications</a>
+          <a class="active" href="teaching.html">Teaching</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card header">
+      <h1 class="h-title">Teaching</h1>
+      <p class="h-sub">
+        Teaching assistantships, tutorials, and resources (as I add them).
+      </p>
+    </div>
+
+    <div class="card section">
+      <h2>Teaching / TA</h2>
+      <!-- EDIT: Update this list -->
+      <ul class="list">
+        <li><b>CS6007: Multi-Agent Machine Learning</b> — Teaching Assistant (2025)</li>
+        <li>(Add more courses / roles here)</li>
+      </ul>
+    </div>
+
+    <div class="card section" style="margin-top:14px;">
+      <h2>Resources</h2>
+      <p>
+        I will add notes / problem sets / helpful links here as they become available.
+        (Yes, I’m building them. No, I’m not procrastinating. I’m “incubating.”)
+      </p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© <span id="yr"></span> Bittu Kumar</div>
+      <div>Last updated: <span id="updated"></span></div>
+    </div>
+  </footer>
+
+  <script>
+    const now = new Date();
+    document.getElementById("yr").textContent = now.getFullYear();
+    document.getElementById("updated").textContent =
+      now.toLocaleDateString(undefined, { year:"numeric", month:"short" });
+  </script>
+</body>
+</html>
