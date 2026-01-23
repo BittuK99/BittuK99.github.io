@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bittu Kumar | About</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+
+<body>
+  <header class="nav">
+    <div class="container">
+      <div class="nav-inner">
+        <div class="brand">
+          <span class="brand-dot"></span>
+          <span>Bittu Kumar</span>
+        </div>
+
+        <nav class="nav-links" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a class="active" href="about.html">About</a>
+          <a href="research.html">Research</a>
+          <a href="publications.html">Publications</a>
+          <a href="teaching.html">Teaching</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card header">
+      <h1 class="h-title">About</h1>
+      <!-- EDIT: Short page intro -->
+      <p class="h-sub">
+        A short academic bio and what I care about (no drama, only math).
+      </p>
+    </div>
+
+    <div class="card section">
+      <h2>Bio</h2>
+      <!-- EDIT: Replace this paragraph with your final bio -->
+      <p>
+        I am a Ph.D. research scholar at the Centre for Machine Intelligence and Data Science (CMInDS), IIT Bombay.
+        My primary research interests are kernel methods, optimization, and theoretical machine learning.
+        I enjoy studying how functional-analytic structure (RKHS/RKBS) informs algorithms and guarantees.
+      </p>
+
+      <div class="badges">
+        <span class="badge">Kernel Methods</span>
+        <span class="badge">Optimization</span>
+        <span class="badge">Learning Theory</span>
+        <span class="badge">RKHS / RKBS</span>
+      </div>
+    </div>
+
+    <div class="grid-2" style="margin-top:14px;">
+      <div class="card section">
+        <h2>Research philosophy</h2>
+        <p>
+          I like work that is clean: definitions that actually matter, theorems with interpretable assumptions,
+          and algorithms that are implementable without black magic.
+        </p>
+      </div>
+
+      <div class="card section">
+        <h2>Quick links</h2>
+        <div class="actions">
+          <!-- EDIT: add your email -->
+          <a class="btn primary" href="mailto:your.email@domain.com">Email</a>
+          <a class="btn" href="https://github.com/BittuK99" target="_blank" rel="noopener">GitHub</a>
+          <!-- EDIT: Add later -->
+          <a class="btn" href="#">CV <small>(add later)</small></a>
+          <a class="btn" href="#">Scholar <small>(add later)</small></a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© <span id="yr"></span> Bittu Kumar</div>
+      <div>Last updated: <span id="updated"></span></div>
+    </div>
+  </footer>
+
+  <script>
+    const now = new Date();
+    document.getElementById("yr").textContent = now.getFullYear();
+    document.getElementById("updated").textContent =
+      now.toLocaleDateString(undefined, { year:"numeric", month:"short" });
+  </script>
+</body>
+</html>
