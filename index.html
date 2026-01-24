@@ -24,11 +24,13 @@
   <main class="container">
     <section class="sheet">
       <div class="sheet-inner">
-        <!-- HERO -->
-        <div class="hero">
+
+        <!-- Curated header: name + photo together -->
+        <div class="header">
           <div>
             <h1>Bittu Kumar</h1>
             <div class="tagline">Kernel methods · Optimization · Theoretical machine learning</div>
+
             <div class="meta">
               Ph.D. Research Scholar · IIT Bombay (CMInDS) ·
               <a href="mailto:bittu_kumar@iitb.ac.in"><strong>bittu_kumar@iitb.ac.in</strong></a>
@@ -42,7 +44,7 @@
             </div>
           </div>
 
-          <!-- Photo: clean circle, no distortion -->
+          <!-- Use your exact filename -->
           <div class="photo">
             <img src="assets/bittupic.jpeg" alt="Bittu Kumar photo" />
           </div>
@@ -50,36 +52,69 @@
 
         <div class="divider"></div>
 
-        <!-- CONTENT -->
-        <div class="two-col">
+        <!-- Main content + curated sidebar -->
+        <div class="layout">
           <div>
-            <div class="section-title">About</div>
+            <div class="kicker">About</div>
             <p>
-              I work on kernel methods and optimization with an emphasis on theory that informs practice.
+              I work on <strong>kernel methods</strong> and <strong>optimization</strong> with an emphasis on theory that informs practice.
               I’m interested in spectral structure, scalable approximations, and convergence/generalization guarantees.
             </p>
 
-            <div class="section-title" style="margin-top:16px;">Current focus</div>
+            <div class="divider"></div>
+
+            <div class="kicker">Current focus</div>
             <ul class="list">
               <li>RKHS/RKBS perspectives on optimization dynamics</li>
               <li>Kernel methods in ML theory and applications</li>
               <li>Preconditioning and spectral methods for scalable kernel learning</li>
             </ul>
+
+            <div class="divider"></div>
+
+            <div class="kicker">Navigate</div>
+            <ul class="list">
+              <li><strong><a href="research.html">Research</a></strong> — themes, projects, publications</li>
+              <li><strong><a href="teaching.html">Teaching</a></strong> — TA work and course support</li>
+            </ul>
           </div>
 
-          <div>
-            <div class="section-title">Quick links</div>
-            <div class="quicklinks">
-              <a href="research.html"><strong>Research</strong> — themes, projects, publications</a>
-              <a href="teaching.html"><strong>Teaching</strong> — TA work and course support</a>
+          <aside class="sidebar">
+            <div class="kicker" style="margin-bottom:6px;">Profile</div>
+
+            <div class="side-row">
+              <div class="side-label">Area</div>
+              <div class="side-value">Kernel Methods</div>
+            </div>
+            <div class="side-row">
+              <div class="side-label">Focus</div>
+              <div class="side-value">Optimization + Theory</div>
+            </div>
+            <div class="side-row">
+              <div class="side-label">Affiliation</div>
+              <div class="side-value">IIT Bombay</div>
             </div>
 
-            <div class="section-title" style="margin-top:16px;">Research keywords</div>
-            <p>
-              <strong>Kernel methods</strong>, <strong>optimization</strong>, <strong>learning theory</strong>,
-              <strong>RKHS/RKBS</strong>, <strong>spectral analysis</strong>, <strong>generalization</strong>.
-            </p>
-          </div>
+            <div class="kicker" style="margin-top:14px;">Keywords</div>
+            <div class="pills">
+              <span class="pill">RKHS</span>
+              <span class="pill">RKBS</span>
+              <span class="pill">Nyström</span>
+              <span class="pill">Preconditioning</span>
+              <span class="pill">Stability</span>
+              <span class="pill">Generalization</span>
+            </div>
+
+            <div class="kicker" style="margin-top:14px;">Quick</div>
+            <div class="side-row">
+              <div class="side-label">CV</div>
+              <div class="side-value">Add later</div>
+            </div>
+            <div class="side-row">
+              <div class="side-label">Scholar</div>
+              <div class="side-value">Add later</div>
+            </div>
+          </aside>
         </div>
       </div>
 
