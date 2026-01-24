@@ -1,57 +1,63 @@
 /* =========================================================
-   BITTU KUMAR — GitHub Pages Theme (Clean + Fancy Academic)
-   EDIT: Search "EDIT:" to customize quickly.
+   BITTU KUMAR — Minimal Premium Academic Template (NEW)
+   Design: paper-like, crisp typography, calm accent.
+   EDIT: Search "EDIT:" to customize.
    ========================================================= */
 
 :root{
-  /* EDIT: Primary accent color (nice choices: #1f4ed8 blue, #0f766e teal, #6d28d9 purple) */
-  --accent: #1f4ed8;
-  --accent2: #0f766e;
+  /* EDIT: Accent palette (subtle, academic) */
+  --ink: #0b1220;
+  --muted: #4b5563;
+  --muted2:#6b7280;
 
-  --bg: #f7f8fb;
-  --paper: #ffffff;
-  --text: #0b1220;
-  --muted: #475569;
-  --muted2: #64748b;
-  --line: rgba(2, 6, 23, 0.10);
+  --bg: #f4f3ef;        /* warm paper */
+  --paper: #ffffff;     /* cards */
+  --line: rgba(15, 23, 42, 0.10);
 
-  --shadow: 0 18px 50px rgba(2, 6, 23, 0.08);
-  --shadow2: 0 10px 26px rgba(2, 6, 23, 0.06);
-  --radius: 18px;
-  --max: 1040px;
+  /* Accent: "Oxford teal" vibe */
+  --accent: #0f766e;
+  --accentSoft: rgba(15, 118, 110, 0.10);
+
+  --shadow: 0 14px 38px rgba(2, 6, 23, 0.08);
+  --radius: 16px;
+  --max: 980px;
 
   --serif: ui-serif, Georgia, "Times New Roman", Times, serif;
   --sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Helvetica Neue", sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 }
 
-*{ box-sizing:border-box; }
+*{ box-sizing: border-box; }
 html{ scroll-behavior:smooth; }
 body{
   margin:0;
   font-family: var(--sans);
-  color: var(--text);
+  color: var(--ink);
   background:
-    radial-gradient(900px 520px at 12% 10%, rgba(31,78,216,.10), transparent 60%),
-    radial-gradient(860px 560px at 90% 18%, rgba(15,118,110,.08), transparent 60%),
-    radial-gradient(980px 650px at 40% 95%, rgba(31,78,216,.06), transparent 55%),
-    linear-gradient(180deg, #fbfcff 0%, var(--bg) 100%);
+    radial-gradient(900px 520px at 12% 10%, rgba(15,118,110,.10), transparent 60%),
+    radial-gradient(860px 560px at 90% 18%, rgba(20,184,166,.08), transparent 60%),
+    linear-gradient(180deg, #fbfaf7 0%, var(--bg) 100%);
   line-height: 1.65;
 }
 
-a{ color:inherit; text-decoration:none; }
-a:hover{ opacity:.92; }
+a{ color: inherit; text-decoration: none; }
+a:hover{ opacity: .92; }
 
-.container{ max-width: var(--max); margin: 0 auto; padding: 0 18px; }
+.container{
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 18px;
+}
 
 /* =========================
-   NAVBAR
+   NAV
    ========================= */
 .nav{
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(251,252,255,.78);
-  backdrop-filter: blur(14px);
+  background: rgba(251,250,247,.78);
+  backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--line);
 }
 
@@ -67,21 +73,21 @@ a:hover{ opacity:.92; }
   display:flex;
   align-items:center;
   gap: 10px;
-  font-weight: 950;
+  font-weight: 900;
   letter-spacing: .2px;
   white-space: nowrap;
 }
 
-.brand-dot{
-  width:10px; height:10px;
-  border-radius:999px;
-  background: linear-gradient(135deg, var(--accent), var(--accent2));
-  box-shadow: 0 0 0 6px rgba(31,78,216,.12);
+.brand-mark{
+  width: 12px; height: 12px;
+  border-radius: 999px;
+  background: var(--accent);
+  box-shadow: 0 0 0 6px rgba(15,118,110,.14);
 }
 
 .nav-links{
   display:flex;
-  flex-wrap:wrap;
+  flex-wrap: wrap;
   gap: 8px;
   justify-content:flex-end;
 }
@@ -90,20 +96,20 @@ a:hover{ opacity:.92; }
   font-size: 14px;
   color: var(--muted);
   padding: 8px 11px;
-  border-radius:999px;
+  border-radius: 999px;
   border: 1px solid transparent;
 }
 
 .nav-links a:hover{
-  color: var(--text);
-  background: rgba(2,6,23,.03);
   border-color: var(--line);
+  background: rgba(2,6,23,.03);
+  color: var(--ink);
 }
 
 .nav-links a.active{
-  color: var(--text);
-  background: rgba(31,78,216,.08);
-  border-color: rgba(31,78,216,.22);
+  color: var(--ink);
+  border-color: rgba(15,118,110,.25);
+  background: var(--accentSoft);
 }
 
 /* =========================
@@ -117,8 +123,6 @@ main{ padding: 22px 0 64px; }
   border-radius: var(--radius);
   box-shadow: var(--shadow);
 }
-
-.card.soft{ box-shadow: var(--shadow2); }
 
 .head{
   padding: 28px 24px;
@@ -145,7 +149,7 @@ h1{
   gap: 14px;
   margin-top: 14px;
 }
-@media (max-width: 900px){
+@media(max-width: 900px){
   .grid{ grid-template-columns: 1fr; }
 }
 
@@ -170,10 +174,26 @@ h1{
 
 .profile img{
   width: 92px; height: 92px;
-  border-radius: 20px;
+  border-radius: 18px;
   object-fit: cover;
   border: 1px solid var(--line);
+  background: rgba(2,6,23,.03);
+}
+
+.kv{
+  display:flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.pill{
+  font-size: 12px;
+  color: var(--muted);
+  border: 1px solid var(--line);
   background: rgba(2,6,23,.02);
+  padding: 6px 10px;
+  border-radius: 999px;
 }
 
 .actions{
@@ -191,29 +211,13 @@ h1{
   border-radius: 12px;
   border: 1px solid var(--line);
   background: rgba(2,6,23,.01);
-  font-weight: 750;
+  font-weight: 800;
   font-size: 14px;
 }
 
 .btn.primary{
-  border-color: rgba(31,78,216,.25);
-  background: linear-gradient(135deg, rgba(31,78,216,.12), rgba(15,118,110,.08));
-}
-
-.badges{
-  display:flex;
-  flex-wrap:wrap;
-  gap: 8px;
-  margin-top: 14px;
-}
-
-.badge{
-  font-size: 12px;
-  color: var(--muted);
-  border: 1px solid var(--line);
-  background: rgba(2,6,23,.02);
-  padding: 6px 10px;
-  border-radius: 999px;
+  border-color: rgba(15,118,110,.25);
+  background: rgba(15,118,110,.10);
 }
 
 .list{
@@ -226,27 +230,12 @@ h1{
 .item{
   padding: 14px;
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 14px;
   background: rgba(2,6,23,.015);
 }
-
 .item + .item{ margin-top: 10px; }
-
 .item .title{ font-weight: 950; }
 .item .meta{ color: var(--muted); font-size: 13px; margin-top: 2px; }
-
-.pills{ margin-top: 10px; display:flex; flex-wrap:wrap; gap:8px; }
-.pill{
-  display:inline-flex;
-  align-items:center;
-  gap: 8px;
-  font-size: 12px;
-  font-weight: 800;
-  border: 1px solid var(--line);
-  background: rgba(2,6,23,.01);
-  padding: 6px 10px;
-  border-radius: 999px;
-}
 
 hr.sep{
   border:0;
@@ -256,12 +245,11 @@ hr.sep{
 
 .footer{
   border-top: 1px solid var(--line);
-  background: rgba(251,252,255,.72);
+  background: rgba(251,250,247,.75);
   padding: 18px 0;
   color: var(--muted);
   font-size: 13px;
 }
-
 .footer-inner{
   display:flex;
   align-items:center;
@@ -270,21 +258,20 @@ hr.sep{
   flex-wrap: wrap;
 }
 
-/* Notes typography */
+/* Notes style */
 .note h1{ font-size: 34px; }
-.note h2{ font-size: 18px; margin-top: 18px; }
-.note p{ color: var(--muted); }
-.note code{
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-  font-size: 0.95em;
-  background: rgba(2,6,23,.04);
-  padding: 2px 6px;
-  border-radius: 8px;
-}
+.note h2{ margin-top: 18px; font-size: 18px; }
 .note pre{
+  font-family: var(--mono);
   background: rgba(2,6,23,.04);
+  border: 1px solid var(--line);
   padding: 12px;
   border-radius: 14px;
   overflow:auto;
-  border: 1px solid var(--line);
+}
+.note code{
+  font-family: var(--mono);
+  background: rgba(2,6,23,.04);
+  padding: 2px 6px;
+  border-radius: 8px;
 }

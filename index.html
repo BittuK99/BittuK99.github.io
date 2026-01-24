@@ -11,11 +11,15 @@
   <header class="nav">
     <div class="container">
       <div class="nav-inner">
-        <div class="brand"><span class="brand-dot"></span><span><!-- EDIT: Name -->Bittu Kumar</span></div>
+        <div class="brand">
+          <span class="brand-mark"></span>
+          <span><!-- EDIT: Name -->Bittu Kumar</span>
+        </div>
         <nav class="nav-links" aria-label="Primary">
-          <a class="active" href="index.html">Home + About</a>
-          <a href="research.html">Research + Publications</a>
-          <a href="teaching.html">Teaching + Notes</a>
+          <a class="active" href="index.html">About</a>
+          <a href="research.html">Research</a>
+          <a href="teaching.html">Teaching</a>
+
         </nav>
       </div>
     </div>
@@ -23,68 +27,68 @@
 
   <main class="container">
     <div class="card head">
-      <h1><!-- EDIT: Big title name -->Bittu Kumar</h1>
+      <h1>Bittu Kumar</h1>
       <p class="sub">
-        <!-- EDIT: One-line positioning -->
-        Kernel methods · Optimization · Theoretical machine learning (RKHS/RKBS, generalization, scalable algorithms)
+        <!-- EDIT: One-liner -->
+        Kernel methods · Optimization · Theoretical machine learning
       </p>
-      <div class="badges">
-        <span class="badge">Kernel Methods</span>
-        <span class="badge">Optimization</span>
-        <span class="badge">Learning Theory</span>
-        <span class="badge">RKHS / RKBS</span>
+      <div class="kv">
+        <span class="pill">RKHS / RKBS</span>
+        <span class="pill">Preconditioning</span>
+        <span class="pill">Nyström / Spectral methods</span>
+        <span class="pill">Generalization & Stability</span>
       </div>
     </div>
 
     <div class="grid">
-      <!-- Left: About card -->
-      <div class="card soft section">
+      <div class="card section">
         <div class="profile">
-          <!-- EDIT: Put your photo at assets/profile.jpg -->
+          <!-- EDIT: Put your image at assets/profile.jpg -->
           <img src="assets/profile.jpg" alt="Bittu Kumar photo" />
           <div>
             <div style="font-weight:950;">Ph.D. Research Scholar</div>
-            <div style="color:var(--muted);">CMInDS, IIT Bombay</div>
-            <!-- EDIT: Add city/country if you want -->
+            <!-- EDIT: Affiliation line (or keep simple) -->
+            <div style="color:var(--muted);">IIT Bombay · CMInDS</div>
+            <div style="color:var(--muted2); font-size:14px; margin-top:4px;">
+              <!-- Email already set -->
+              bittu_kumar@iitb.ac.in
+            </div>
           </div>
         </div>
 
         <div class="actions">
-          <!-- EDIT: Replace your email -->
-          <a class="btn primary" href="mailto:your.email@domain.com">Email</a>
+          <a class="btn primary" href="mailto:bittu_kumar@iitb.ac.in">Email</a>
           <a class="btn" href="https://github.com/BittuK99" target="_blank" rel="noopener">GitHub</a>
-          <!-- EDIT: Add later (replace #) -->
+          <!-- EDIT: Add later -->
           <a class="btn" href="#" title="Replace # with your CV link">CV</a>
-          <a class="btn" href="#" title="Replace # with your Google Scholar link">Scholar</a>
+          <a class="btn" href="#" title="Replace # with your Scholar link">Scholar</a>
         </div>
 
         <hr class="sep"/>
 
         <h2>About</h2>
         <p>
-          <!-- EDIT: Your short bio -->
-          I work on kernel methods and optimization for machine learning, with a focus on theory-driven algorithm design.
-          I’m especially interested in spectral structure in kernel learning, scalable approximations (Nyström/sketching),
-          and provable convergence/generalization.
+          <!-- EDIT: Replace with your final bio -->
+          I work on kernel methods and optimization with an emphasis on theory that informs practice.
+          I am interested in spectral structure, scalable approximations, and convergence/generalization guarantees.
         </p>
       </div>
 
-      <!-- Right: Quick navigation + highlights -->
-      <div class="card soft section">
-        <h2>What’s on this site</h2>
+      <div class="card section">
+        <h2>Navigate</h2>
         <ul class="list">
-          <li><b><a href="research.html">Research + Publications</a></b> — themes + papers list (with links).</li>
-          <li><b><a href="teaching.html">Teaching + Notes</a></b> — TA roles + personal notes hub.</li>
+          <li><b><a href="research.html">Research </a></b> — themes, projects, paper list.</li>
+          <li><b><a href="teaching.html">Teaching </a></b> — TA work and my study notes hub.</li>
         </ul>
 
         <hr class="sep"/>
 
-        <h2>Currently exploring</h2>
-        <!-- EDIT: Update these anytime -->
+        <h2>Current focus</h2>
         <ul class="list">
-          <li>Preconditioning and acceleration for large-scale kernel learning.</li>
-          <li>RKHS/RKBS viewpoints on optimization dynamics and implicit bias.</li>
-          <li>Randomized approximations with theory-backed guarantees.</li>
+          <!-- EDIT: update anytime -->
+          <li>Preconditioning for large-scale kernel learning and optimization.</li>
+          <li>RKHS/RKBS perspectives on optimization dynamics and implicit bias.</li>
+          <li>Randomized approximations (Nyström / Lanczos) and conditioning.</li>
         </ul>
       </div>
     </div>
