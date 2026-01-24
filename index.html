@@ -6,68 +6,83 @@
   <title>Bittu Kumar | Home</title>
   <link rel="stylesheet" href="assets/style.css" />
 </head>
-<body>
-<header class="nav">
-  <div class="container">
-    <div class="nav-inner">
-      <div class="brand">Bittu Kumar</div>
-      <nav class="nav-links">
-        <a class="active" href="index.html">About</a>
-        <a href="research.html">Research</a>
-        <a href="teaching.html">Teaching</a>
-      </nav>
-    </div>
-  </div>
-</header>
 
-<main class="container">
-  <section class="sheet">
-    <div class="inner">
-      <div class="hero">
-        <div>
-          <h1>Bittu Kumar</h1>
-          <div class="tag">Kernel methods · Optimization · Theoretical machine learning</div>
-          <div class="meta">Ph.D. Research Scholar · IIT Bombay (CMInDS) · <a href="mailto:bittu_kumar@iitb.ac.in"><b>bittu_kumar@iitb.ac.in</b></a></div>
-          <div class="actions">
-            <a class="btn primary" href="mailto:bittu_kumar@iitb.ac.in">Email</a>
-            <a class="btn" href="https://github.com/BittuK99" target="_blank" rel="noopener">GitHub</a>
-            <a class="btn" href="#" title="Replace # with your CV link">CV</a>
-            <a class="btn" href="#" title="Replace # with your Scholar link">Scholar</a>
+<body>
+  <header class="nav">
+    <div class="container">
+      <div class="nav-inner">
+        <div class="brand">Bittu Kumar</div>
+        <nav class="nav-links" aria-label="Primary">
+          <a class="active" href="index.html">About</a>
+          <a href="research.html">Research</a>
+          <a href="teaching.html">Teaching</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="sheet">
+      <div class="inner">
+
+        <div class="hero">
+          <div>
+            <h1>Bittu Kumar</h1>
+            <div class="tagline">Kernel methods · Optimization · Theoretical machine learning</div>
+
+            <div class="meta">
+              Ph.D. Research Scholar · IIT Bombay (CMInDS) ·
+              <a href="mailto:bittu_kumar@iitb.ac.in"><b>bittu_kumar@iitb.ac.in</b></a>
+            </div>
+
+            <div class="actions">
+              <a class="btn primary" href="mailto:bittu_kumar@iitb.ac.in">Email</a>
+              <a class="btn" href="https://github.com/BittuK99" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn" href="#" title="Replace # with your CV link">CV</a>
+              <a class="btn" href="#" title="Replace # with your Scholar link">Scholar</a>
+            </div>
+          </div>
+
+          <div class="photo">
+            <img src="assets/bittupic.jpeg" alt="Bittu Kumar photo" />
           </div>
         </div>
-        <div class="photo"><img src="assets/bittupic.jpeg" alt="Bittu Kumar photo"></div>
+
+        <div class="div"></div>
+
+        <div class="kicker">About</div>
+        <p>
+          I work on <b>kernel methods</b> and <b>optimization</b> with an emphasis on theory that informs practice.
+          I’m interested in spectral structure, scalable approximations, and convergence/generalization guarantees.
+        </p>
+
+        <div class="kicker" style="margin-top:18px;">Current focus</div>
+        <ul>
+          <li>RKHS/RKBS perspectives on optimization dynamics</li>
+          <li>Kernel methods in ML theory and applications</li>
+          <li>Preconditioning and spectral methods for scalable kernel learning</li>
+        </ul>
+
+        <div class="kicker" style="margin-top:18px;">Navigate</div>
+        <ul>
+          <li><b><a href="research.html">Research</a></b> — themes, projects, publications</li>
+          <li><b><a href="teaching.html">Teaching</a></b> — TA work and course support</li>
+        </ul>
+
       </div>
 
-      <div class="div"></div>
+      <div class="footer">
+        <div>© <span id="yr"></span> Bittu Kumar</div>
+        <div>Last updated: <span id="updated"></span></div>
+      </div>
+    </section>
+  </main>
 
-      <div class="kicker">About</div>
-      <p>I work on <b>kernel methods</b> and <b>optimization</b> with an emphasis on theory that informs practice. I’m interested in spectral structure, scalable approximations, and convergence/generalization guarantees.</p>
-
-      <div class="kicker" style="margin-top:18px;">Current focus</div>
-      <ul>
-        <li>RKHS/RKBS perspectives on optimization dynamics</li>
-        <li>Kernel methods in ML theory and applications</li>
-        <li>Preconditioning and spectral methods for scalable kernel learning</li>
-      </ul>
-
-      <div class="kicker" style="margin-top:18px;">Navigate</div>
-      <ul>
-        <li><b><a href="research.html">Research</a></b> — themes, projects, publications</li>
-        <li><b><a href="teaching.html">Teaching</a></b> — TA work and course support</li>
-      </ul>
-    </div>
-    <div class="footer">
-      <div>© <span id="yr"></span> Bittu Kumar</div>
-      <div>Last updated: <span id="updated"></span></div>
-    </div>
-  </section>
-</main>
-
-<script>
-  const now = new Date();
-  document.getElementById("yr").textContent = now.getFullYear();
-  document.getElementById("updated").textContent =
-    now.toLocaleDateString(undefined, { year:"numeric", month:"short" });
-</script>
+  <script>
+    const now = new Date();
+    document.getElementById("yr").textContent = now.getFullYear();
+    document.getElementById("updated").textContent =
+      now.toLocaleDateString(undefined, { year:"numeric", month:"short" });
+  </script>
 </body>
 </html>
