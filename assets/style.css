@@ -1,47 +1,54 @@
 /* =========================================================
-   BITTU KUMAR — Minimal Premium Academic Template (NEW)
-   Design: paper-like, crisp typography, calm accent.
-   EDIT: Search "EDIT:" to customize.
+   BITTU KUMAR — Premium Academic Theme (Clean + Attractive)
+   Works for: index.html / research.html / teaching.html / notes
    ========================================================= */
 
 :root{
-  /* EDIT: Accent palette (subtle, academic) */
   --ink: #0b1220;
-  --muted: #4b5563;
-  --muted2:#6b7280;
+  --muted: #475569;
+  --muted2:#64748b;
 
-  --bg: #f4f3ef;        /* warm paper */
-  --paper: #ffffff;     /* cards */
-  --line: rgba(15, 23, 42, 0.10);
+  /* background */
+  --bg1: #f6f7fb;
+  --bg2: #eef2ff;
 
-  /* Accent: "Oxford teal" vibe */
-  --accent: #0f766e;
-  --accentSoft: rgba(15, 118, 110, 0.10);
+  /* card */
+  --paper: rgba(255,255,255,0.86);
+  --line: rgba(2, 6, 23, 0.10);
 
-  --shadow: 0 14px 38px rgba(2, 6, 23, 0.08);
-  --radius: 16px;
-  --max: 980px;
+  /* accents (cool academic palette) */
+  --accent: #3b82f6;     /* clean blue */
+  --accent2: #06b6d4;    /* cyan */
+  --accentSoft: rgba(59,130,246,0.10);
+
+  --shadow: 0 18px 55px rgba(2, 6, 23, 0.10);
+  --shadow2: 0 12px 28px rgba(2, 6, 23, 0.08);
+
+  --radius: 18px;
+  --max: 1050px;
 
   --serif: ui-serif, Georgia, "Times New Roman", Times, serif;
   --sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Helvetica Neue", sans-serif;
   --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 }
 
-*{ box-sizing: border-box; }
+*{ box-sizing:border-box; }
 html{ scroll-behavior:smooth; }
+
 body{
   margin:0;
   font-family: var(--sans);
   color: var(--ink);
   background:
-    radial-gradient(900px 520px at 12% 10%, rgba(15,118,110,.10), transparent 60%),
-    radial-gradient(860px 560px at 90% 18%, rgba(20,184,166,.08), transparent 60%),
-    linear-gradient(180deg, #fbfaf7 0%, var(--bg) 100%);
+    radial-gradient(900px 520px at 12% 10%, rgba(59,130,246,.16), transparent 60%),
+    radial-gradient(860px 560px at 90% 18%, rgba(6,182,212,.12), transparent 60%),
+    radial-gradient(980px 650px at 40% 95%, rgba(99,102,241,.10), transparent 55%),
+    linear-gradient(180deg, #fbfcff 0%, var(--bg1) 55%, var(--bg2) 100%);
   line-height: 1.65;
 }
 
-a{ color: inherit; text-decoration: none; }
-a:hover{ opacity: .92; }
+a{ color:inherit; text-decoration:none; }
+a:hover{ opacity: .93; }
 
 .container{
   max-width: var(--max);
@@ -50,14 +57,14 @@ a:hover{ opacity: .92; }
 }
 
 /* =========================
-   NAV
+   NAVBAR
    ========================= */
 .nav{
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(251,250,247,.78);
-  backdrop-filter: blur(12px);
+  background: rgba(255,255,255,0.55);
+  backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--line);
 }
 
@@ -73,21 +80,22 @@ a:hover{ opacity: .92; }
   display:flex;
   align-items:center;
   gap: 10px;
-  font-weight: 900;
+  font-weight: 950;
   letter-spacing: .2px;
   white-space: nowrap;
 }
 
 .brand-mark{
-  width: 12px; height: 12px;
+  width: 12px;
+  height: 12px;
   border-radius: 999px;
-  background: var(--accent);
-  box-shadow: 0 0 0 6px rgba(15,118,110,.14);
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  box-shadow: 0 0 0 7px rgba(59,130,246,.14);
 }
 
 .nav-links{
   display:flex;
-  flex-wrap: wrap;
+  flex-wrap:wrap;
   gap: 8px;
   justify-content:flex-end;
 }
@@ -98,58 +106,78 @@ a:hover{ opacity: .92; }
   padding: 8px 11px;
   border-radius: 999px;
   border: 1px solid transparent;
+  transition: 0.18s ease;
 }
 
 .nav-links a:hover{
-  border-color: var(--line);
-  background: rgba(2,6,23,.03);
   color: var(--ink);
+  background: rgba(2,6,23,.03);
+  border-color: var(--line);
 }
 
 .nav-links a.active{
   color: var(--ink);
-  border-color: rgba(15,118,110,.25);
   background: var(--accentSoft);
+  border-color: rgba(59,130,246,.26);
 }
 
 /* =========================
-   LAYOUT
+   MAIN LAYOUT
    ========================= */
 main{ padding: 22px 0 64px; }
 
 .card{
   background: var(--paper);
-  border: 1px solid var(--line);
+  border: 1px solid rgba(2,6,23,0.10);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
 }
 
+.card.soft{
+  box-shadow: var(--shadow2);
+}
+
 .head{
-  padding: 28px 24px;
+  padding: 30px 26px;
   margin-top: 22px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* subtle gradient stripe on header card */
+.head::before{
+  content:"";
+  position:absolute;
+  inset: -40px -40px auto auto;
+  width: 220px; height: 220px;
+  background: radial-gradient(circle at 30% 30%, rgba(59,130,246,.22), transparent 55%),
+              radial-gradient(circle at 60% 70%, rgba(6,182,212,.18), transparent 55%);
+  transform: rotate(18deg);
 }
 
 h1{
-  margin:0;
+  margin: 0;
   font-family: var(--serif);
-  font-size: 40px;
-  letter-spacing: -0.7px;
-  line-height: 1.1;
+  font-size: 42px;
+  letter-spacing: -0.8px;
+  line-height: 1.12;
+  position: relative;
 }
 
 .sub{
   margin: 12px 0 0;
   color: var(--muted);
   max-width: 78ch;
+  position: relative;
 }
 
 .grid{
   display:grid;
-  grid-template-columns: 1.2fr .8fr;
+  grid-template-columns: 1.2fr 0.8fr;
   gap: 14px;
   margin-top: 14px;
 }
-@media(max-width: 900px){
+@media(max-width: 920px){
   .grid{ grid-template-columns: 1fr; }
 }
 
@@ -159,13 +187,14 @@ h1{
 }
 
 .section h2{
-  margin:0 0 10px;
+  margin: 0 0 10px;
   font-size: 18px;
   letter-spacing: -0.2px;
 }
 
-.section p{ margin:0; color: var(--muted); }
-
+/* =========================
+   PROFILE
+   ========================= */
 .profile{
   display:flex;
   gap: 14px;
@@ -173,32 +202,20 @@ h1{
 }
 
 .profile img{
-  width: 92px; height: 92px;
+  width: 96px;
+  height: 96px;
   border-radius: 18px;
   object-fit: cover;
-  border: 1px solid var(--line);
+  border: 1px solid rgba(2,6,23,0.12);
   background: rgba(2,6,23,.03);
 }
 
-.kv{
-  display:flex;
-  gap: 10px;
-  flex-wrap: wrap;
-  margin-top: 12px;
-}
-
-.pill{
-  font-size: 12px;
-  color: var(--muted);
-  border: 1px solid var(--line);
-  background: rgba(2,6,23,.02);
-  padding: 6px 10px;
-  border-radius: 999px;
-}
-
+/* =========================
+   BUTTONS
+   ========================= */
 .actions{
   display:flex;
-  flex-wrap: wrap;
+  flex-wrap:wrap;
   gap: 10px;
   margin-top: 14px;
 }
@@ -209,17 +226,45 @@ h1{
   justify-content:center;
   padding: 10px 13px;
   border-radius: 12px;
-  border: 1px solid var(--line);
-  background: rgba(2,6,23,.01);
-  font-weight: 800;
+  border: 1px solid rgba(2,6,23,0.12);
+  background: rgba(255,255,255,0.55);
+  font-weight: 850;
   font-size: 14px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn:hover{
+  transform: translateY(-1px);
+  box-shadow: 0 10px 22px rgba(2,6,23,.10);
 }
 
 .btn.primary{
-  border-color: rgba(15,118,110,.25);
-  background: rgba(15,118,110,.10);
+  border-color: rgba(59,130,246,.30);
+  background: linear-gradient(135deg, rgba(59,130,246,.18), rgba(6,182,212,.10));
 }
 
+/* =========================
+   PILLS / TAGS
+   ========================= */
+.kv{
+  display:flex;
+  gap: 10px;
+  flex-wrap:wrap;
+  margin-top: 12px;
+}
+
+.pill{
+  font-size: 12px;
+  color: var(--muted);
+  border: 1px solid rgba(2,6,23,0.10);
+  background: rgba(255,255,255,0.55);
+  padding: 6px 10px;
+  border-radius: 999px;
+}
+
+/* =========================
+   LISTS / ITEMS
+   ========================= */
 .list{
   margin: 0;
   padding-left: 18px;
@@ -229,42 +274,49 @@ h1{
 
 .item{
   padding: 14px;
-  border: 1px solid var(--line);
+  border: 1px solid rgba(2,6,23,0.10);
   border-radius: 14px;
-  background: rgba(2,6,23,.015);
+  background: rgba(255,255,255,0.50);
 }
 .item + .item{ margin-top: 10px; }
 .item .title{ font-weight: 950; }
 .item .meta{ color: var(--muted); font-size: 13px; margin-top: 2px; }
 
+/* separators */
 hr.sep{
   border:0;
-  border-top:1px solid var(--line);
+  border-top:1px solid rgba(2,6,23,0.10);
   margin: 14px 0;
 }
 
+/* =========================
+   FOOTER
+   ========================= */
 .footer{
-  border-top: 1px solid var(--line);
-  background: rgba(251,250,247,.75);
+  border-top: 1px solid rgba(2,6,23,0.10);
+  background: rgba(255,255,255,0.45);
   padding: 18px 0;
   color: var(--muted);
   font-size: 13px;
 }
+
 .footer-inner{
   display:flex;
   align-items:center;
   justify-content:space-between;
   gap: 10px;
-  flex-wrap: wrap;
+  flex-wrap:wrap;
 }
 
-/* Notes style */
-.note h1{ font-size: 34px; }
+/* =========================
+   NOTES (optional)
+   ========================= */
+.note h1{ font-size: 36px; }
 .note h2{ margin-top: 18px; font-size: 18px; }
 .note pre{
   font-family: var(--mono);
   background: rgba(2,6,23,.04);
-  border: 1px solid var(--line);
+  border: 1px solid rgba(2,6,23,0.10);
   padding: 12px;
   border-radius: 14px;
   overflow:auto;
