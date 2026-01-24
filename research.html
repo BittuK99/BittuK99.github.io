@@ -3,69 +3,87 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Bittu Kumar | Research</title>
+  <title>Bittu Kumar | Research + Publications</title>
   <link rel="stylesheet" href="assets/style.css" />
 </head>
+
 <body>
   <header class="nav">
     <div class="container">
       <div class="nav-inner">
         <div class="brand"><span class="brand-dot"></span><span>Bittu Kumar</span></div>
         <nav class="nav-links" aria-label="Primary">
-          <a href="index.html">Home</a>
-          <a href="about.html">About</a>
-          <a class="active" href="research.html">Research</a>
-          <a href="publications.html">Publications</a>
-          <a href="teaching.html">Teaching</a>
+          <a href="index.html">Home + About</a>
+          <a class="active" href="research.html">Research + Publications</a>
+          <a href="teaching.html">Teaching + Notes</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="container">
-    <div class="card page-head">
-      <h1 class="h-title">Research</h1>
-      <p class="h-sub">Themes and directions in kernel methods, optimization, and learning theory.</p>
+    <div class="card head">
+      <h1>Research + Publications</h1>
+      <p class="sub">
+        <!-- EDIT: one line -->
+        Themes in kernels/optimization/theory, plus a clean publications list.
+      </p>
     </div>
 
-    <div class="card section">
+    <!-- Research section -->
+    <div class="card soft section">
       <h2>Research themes</h2>
-      <div class="grid-2" style="margin-top:12px;">
-        <div class="feature">
-          <p class="title">Kernel methods & representation</p>
-          <p class="desc">RKHS/RKBS viewpoints on inductive bias, interpolation, and function space geometry.</p>
-        </div>
-        <div class="feature">
-          <p class="title">Optimization for learning</p>
-          <p class="desc">First-order methods, rates, and how preconditioning changes the story.</p>
-        </div>
-        <div class="feature">
-          <p class="title">Scalable kernel learning</p>
-          <p class="desc">Nyström / Lanczos / sketching approaches for large-scale kernel systems.</p>
-        </div>
-        <div class="feature">
-          <p class="title">Learning theory</p>
-          <p class="desc">Generalization, stability, implicit regularization, and algorithm-dependent bounds.</p>
-        </div>
+
+      <div class="item">
+        <div class="title">Kernel methods & representation</div>
+        <div class="meta">RKHS/RKBS viewpoints on inductive bias, interpolation, and functional-analytic structure.</div>
+      </div>
+
+      <div class="item">
+        <div class="title">Optimization for learning</div>
+        <div class="meta">First-order methods, rates, preconditioning, and how geometry shapes convergence.</div>
+      </div>
+
+      <div class="item">
+        <div class="title">Scalable kernel learning</div>
+        <div class="meta">Nyström / sketching / Lanczos-style approximations and their impact on conditioning.</div>
+      </div>
+
+      <div class="item">
+        <div class="title">Learning theory</div>
+        <div class="meta">Generalization, stability, implicit regularization, and algorithm-dependent guarantees.</div>
       </div>
 
       <div class="badges">
         <span class="badge">Nyström</span>
         <span class="badge">Preconditioning</span>
-        <span class="badge">Spectral methods</span>
+        <span class="badge">Spectral analysis</span>
         <span class="badge">Generalization</span>
       </div>
     </div>
 
-    <div class="card soft section" style="margin-top:14px;">
-      <h2>Current directions</h2>
-      <!-- EDIT: Replace with your true directions -->
-      <ul class="list">
-        <li>Preconditioned optimization for kernel objectives: convergence + implementable updates.</li>
-        <li>How spectral structure controls conditioning and optimization dynamics in kernel learning.</li>
-        <li>Randomized approximations and their effect on statistical + computational tradeoffs.</li>
-        <li>RKBS/sip-RKBS formulations with practical computation.</li>
-      </ul>
+    <!-- Publications section -->
+    <div class="card soft section">
+      <h2>Publications</h2>
+
+      <!-- FUNNY PLACEHOLDER (as you asked) -->
+      <p>
+        Nothing listed yet — my papers are currently doing warm-up reps in the proof gym 💪📄.
+        When something is out, I’ll update this page faster than gradient descent on a well-conditioned kernel matrix.
+      </p>
+
+      <!-- EDIT: When you have papers, copy this block and fill it -->
+      <!--
+      <div class="item">
+        <div class="title">Paper title</div>
+        <div class="meta">Venue / Status · Year · Authors</div>
+        <div class="pills">
+          <a class="pill" href="PDF_LINK" target="_blank" rel="noopener">PDF</a>
+          <a class="pill" href="DOI_LINK" target="_blank" rel="noopener">DOI</a>
+          <a class="pill" href="CODE_LINK" target="_blank" rel="noopener">Code</a>
+        </div>
+      </div>
+      -->
     </div>
   </main>
 
