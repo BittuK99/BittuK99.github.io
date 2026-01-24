@@ -13,80 +13,98 @@
       <div class="nav-inner">
         <div class="brand">
           <span class="brand-mark"></span>
-          <span><!-- EDIT: Name -->Bittu Kumar</span>
+          <span>Bittu Kumar</span>
         </div>
         <nav class="nav-links" aria-label="Primary">
           <a class="active" href="index.html">About</a>
           <a href="research.html">Research</a>
           <a href="teaching.html">Teaching</a>
-
         </nav>
       </div>
     </div>
   </header>
 
   <main class="container">
+    <!-- HERO HEADER (clean + premium) -->
     <div class="card head">
       <h1>Bittu Kumar</h1>
-      <p class="sub">
-        <!-- EDIT: One-liner -->
-        Kernel methods · Optimization · Theoretical machine learning
-      </p>
-      <div class="kv">
-        <span class="pill">Kernel methods in ML</span>
-        <span class="pill">Reproducing kernel Hilbert and Banach space theory </span>
-        <span class="pill">Generalization & Stability</span>
-      </div>
+      <p class="sub">Kernel methods · Optimization · Theoretical machine learning</p>
     </div>
 
+    <!-- MAIN GRID -->
     <div class="grid">
+      <!-- LEFT: Profile + About (Hero card) -->
       <div class="card section">
         <div class="profile">
-          <!-- EDIT: Put your image at assets/profile.jpg -->
+          <!-- Your image -->
           <img src="assets/bittupic.jpeg" alt="Bittu Kumar photo" />
           <div>
-            <div style="font-weight:950;">Ph.D. Research Scholar</div>
-            <!-- EDIT: Affiliation line (or keep simple) -->
+            <div style="font-weight:950; font-size:16px;">Ph.D. Research Scholar</div>
             <div style="color:var(--muted);">IIT Bombay · CMInDS</div>
             <div style="color:var(--muted2); font-size:14px; margin-top:4px;">
-              <!-- Email already set -->
               bittu_kumar@iitb.ac.in
             </div>
           </div>
         </div>
 
+        <!-- Action buttons -->
         <div class="actions">
           <a class="btn primary" href="mailto:bittu_kumar@iitb.ac.in">Email</a>
           <a class="btn" href="https://github.com/BittuK99" target="_blank" rel="noopener">GitHub</a>
-          <!-- EDIT: Add later -->
           <a class="btn" href="#" title="Replace # with your CV link">CV</a>
-          <a class="btn" href="#" title="Replace # with your Scholar link">Scholar</a>
+          <a class="btn" href="#" title="Replace # with your Google Scholar link">Scholar</a>
+        </div>
+
+        <!-- Research identity pills (moved here for better balance) -->
+        <div class="kv">
+          <span class="pill">Kernel methods in ML</span>
+          <span class="pill">RKHS / RKBS theory</span>
+          <span class="pill">Generalization & stability</span>
         </div>
 
         <hr class="sep"/>
 
+        <!-- About -->
         <h2>About</h2>
         <p>
-          <!-- EDIT: Replace with your final bio -->
           I work on kernel methods and optimization with an emphasis on theory that informs practice.
           I am interested in spectral structure, scalable approximations, and convergence/generalization guarantees.
         </p>
+
+        <!-- Optional: a subtle one-liner to add polish -->
+        <p style="margin-top:10px; color:var(--muted);">
+          I like results that are both <b style="color:var(--ink);">provable</b> and <b style="color:var(--ink);">implementable</b>.
+        </p>
       </div>
 
+      <!-- RIGHT: Compact quick info panel -->
       <div class="card section">
-        <h2>Navigate</h2>
-        <ul class="list">
-          <li><b><a href="research.html">Research </a></b> — themes, projects, paper list.</li>
-          <li><b><a href="teaching.html">Teaching </a></b> — TA work and my study notes hub.</li>
-        </ul>
+        <h2>Highlights</h2>
+
+        <div class="item">
+          <div class="title">Focus</div>
+          <div class="meta">Kernel methods · optimization · theoretical ML</div>
+        </div>
+
+        <div class="item">
+          <div class="title">Interests</div>
+          <div class="meta">Spectral methods, preconditioning, stability/generalization</div>
+        </div>
 
         <hr class="sep"/>
 
         <h2>Current focus</h2>
         <ul class="list">
-          <!-- EDIT: update anytime -->
-          <li>RKHS/RKBS perspectives on optimization dynamics </li>
-          <li>Kernel Methods in machine learning theory and applications </li>
+          <li>RKHS/RKBS perspectives on optimization dynamics</li>
+          <li>Kernel methods in ML theory and applications</li>
+        </ul>
+
+        <hr class="sep"/>
+
+        <h2>Quick links</h2>
+        <ul class="list">
+          <li><b><a href="research.html">Research</a></b> — themes, projects, publications</li>
+          <li><b><a href="teaching.html">Teaching</a></b> — TA work and course support</li>
         </ul>
       </div>
     </div>
