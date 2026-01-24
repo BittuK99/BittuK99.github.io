@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Bittu Kumar | Teaching </title>
+  <title>Bittu Kumar | Teaching</title>
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 
@@ -11,68 +11,49 @@
   <header class="nav">
     <div class="container">
       <div class="nav-inner">
-        <div class="brand"><span class="brand-mark"></span><span>Bittu Kumar</span></div>
+        <div class="brand">Bittu Kumar</div>
         <nav class="nav-links" aria-label="Primary">
           <a href="index.html">About</a>
           <a href="research.html">Research</a>
-          <a class="active" href="teaching.html">Teaching </a>
+          <a class="active" href="teaching.html">Teaching</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="container">
-    <div class="card head">
-      <h1>Teaching </h1>
-      <p class="sub">
-        My notes and TA works
-      </p>
-    </div>
+    <section class="sheet">
+      <div class="sheet-inner">
+        <div class="section-title">Teaching</div>
+        <h1 style="margin:0; font-family:var(--serif); font-size:40px; letter-spacing:-0.6px;">Teaching Assistantships</h1>
 
-    <div class="card section">
-      <h2>Teaching</h2>
-<p style="color:var(--muted); margin:0 0 10px;">
-  Teaching assistantships across optimization and theoretical ML courses.
-</p>
+        <p style="margin-top:10px;">
+          I have supported coursework in optimization and machine learning through teaching assistantships.
+        </p>
 
-<ul class="list">
-  <li><b>SC 653</b> — Optimization for Large Scale Machine Learning (Teaching Assistant)</li>
-  <li><b>DS 602</b> — Mathematics of Deep Learning (Teaching Assistant)</li>
-  <li><b>CS6007</b> — Multi-Agent Machine Learning (Teaching Assistant)</li>
-</ul>
+        <div class="divider"></div>
 
-    </div>
+        <div class="section-title">Courses</div>
+        <ul class="list">
+          <li><strong>SC 653</strong> — Optimization for Large Scale Machine Learning (Teaching Assistant)</li>
+          <li><strong>DS 602</strong> — Mathematics of Deep Learning (Teaching Assistant)</li>
+          <li><strong>CS6007</strong> — Multi-Agent Machine Learning (Teaching Assistant)</li>
+        </ul>
 
-    <div class="card section">
-      <h2>Notes</h2>
-      <p>
-        coming soon...
-      </p>
-      <div class="actions">
-        <a class="btn primary" href="notes/index.html">Open Notes Hub</a>
+        <div class="divider"></div>
+
+        <div class="section-title">Notes</div>
+        <p>
+          I’ll add my notes here soon (Operator Theory, Transform Calculus, etc.). For now, this page stays clean.
+        </p>
       </div>
 
-      <hr class="sep"/>
-
-      <div class="item">
-        <div class="title"><a href="notes/operator-theory.html">Operator Theory</a></div>
-        <div class="meta">Definitions, spectra, compact operators, and intuition.</div>
+      <div class="sheet-footer">
+        <div>© <span id="yr"></span> Bittu Kumar</div>
+        <div>Last updated: <span id="updated"></span></div>
       </div>
-
-      <!-- EDIT: Add more notes later -->
-      <div class="item">
-        <div class="title">Transform Calculus (will add later)</div>
-        <div class="meta">Create notes/transform-calculus.html and link it here.</div>
-      </div>
-    </div>
+    </section>
   </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div>© <span id="yr"></span> Bittu Kumar</div>
-      <div>Last updated: <span id="updated"></span></div>
-    </div>
-  </footer>
 
   <script>
     const now = new Date();

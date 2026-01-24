@@ -11,10 +11,7 @@
   <header class="nav">
     <div class="container">
       <div class="nav-inner">
-        <div class="brand">
-          <span class="brand-mark"></span>
-          <span>Bittu Kumar</span>
-        </div>
+        <div class="brand">Bittu Kumar</div>
         <nav class="nav-links" aria-label="Primary">
           <a class="active" href="index.html">About</a>
           <a href="research.html">Research</a>
@@ -25,89 +22,73 @@
   </header>
 
   <main class="container">
+    <section class="sheet">
+      <div class="sheet-inner">
+        <!-- HERO -->
+        <div class="hero">
+          <div>
+            <h1>Bittu Kumar</h1>
+            <div class="tagline">Kernel methods · Optimization · Theoretical machine learning</div>
+            <div class="meta">
+              Ph.D. Research Scholar · IIT Bombay (CMInDS) ·
+              <a href="mailto:bittu_kumar@iitb.ac.in"><strong>bittu_kumar@iitb.ac.in</strong></a>
+            </div>
 
-    <!-- HERO: Name + photo in one place -->
-    <section class="card hero">
-      <div class="hero-grid">
-        <div class="hero-left">
-          <div class="hero-kicker">Ph.D. Research Scholar · IIT Bombay (CMInDS)</div>
-          <h1 class="hero-title">Bittu Kumar</h1>
-          <p class="hero-sub">
-            Kernel methods · Optimization · Theoretical machine learning
-          </p>
-
-          <div class="kv">
-            <span class="pill">Kernel methods in ML</span>
-            <span class="pill">RKHS / RKBS theory</span>
-            <span class="pill">Generalization & stability</span>
+            <div class="actions">
+              <a class="btn primary" href="mailto:bittu_kumar@iitb.ac.in">Email</a>
+              <a class="btn" href="https://github.com/BittuK99" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn" href="#" title="Replace # with your CV link">CV</a>
+              <a class="btn" href="#" title="Replace # with your Scholar link">Scholar</a>
+            </div>
           </div>
 
-          <div class="actions hero-actions">
-            <a class="btn primary" href="mailto:bittu_kumar@iitb.ac.in">Email</a>
-            <a class="btn" href="https://github.com/BittuK99" target="_blank" rel="noopener">GitHub</a>
-            <a class="btn" href="#" title="Replace # with your CV link">CV</a>
-            <a class="btn" href="#" title="Replace # with your Google Scholar link">Scholar</a>
-          </div>
-
-          <div class="hero-meta">
-            <span class="meta-chip">bittu_kumar@iitb.ac.in</span>
+          <!-- Photo: clean circle, no distortion -->
+          <div class="photo">
+            <img src="assets/bittupic.jpeg" alt="Bittu Kumar photo" />
           </div>
         </div>
-        <div class="photo-frame">
-  <div class="photo">
-    <img src="assets/bittupic.jpeg" alt="Bittu Kumar photo" />
-  </div>
-</div>
+
+        <div class="divider"></div>
+
+        <!-- CONTENT -->
+        <div class="two-col">
+          <div>
+            <div class="section-title">About</div>
+            <p>
+              I work on kernel methods and optimization with an emphasis on theory that informs practice.
+              I’m interested in spectral structure, scalable approximations, and convergence/generalization guarantees.
+            </p>
+
+            <div class="section-title" style="margin-top:16px;">Current focus</div>
+            <ul class="list">
+              <li>RKHS/RKBS perspectives on optimization dynamics</li>
+              <li>Kernel methods in ML theory and applications</li>
+              <li>Preconditioning and spectral methods for scalable kernel learning</li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="section-title">Quick links</div>
+            <div class="quicklinks">
+              <a href="research.html"><strong>Research</strong> — themes, projects, publications</a>
+              <a href="teaching.html"><strong>Teaching</strong> — TA work and course support</a>
+            </div>
+
+            <div class="section-title" style="margin-top:16px;">Research keywords</div>
+            <p>
+              <strong>Kernel methods</strong>, <strong>optimization</strong>, <strong>learning theory</strong>,
+              <strong>RKHS/RKBS</strong>, <strong>spectral analysis</strong>, <strong>generalization</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="sheet-footer">
+        <div>© <span id="yr"></span> Bittu Kumar</div>
+        <div>Last updated: <span id="updated"></span></div>
       </div>
     </section>
-
-    <!-- BELOW HERO: About + quick blocks -->
-    <div class="grid">
-      <div class="card section">
-        <h2>About</h2>
-        <p>
-          I work on kernel methods and optimization with an emphasis on theory that informs practice.
-          I am interested in spectral structure, scalable approximations, and convergence/generalization guarantees.
-        </p>
-
-        <hr class="sep"/>
-
-        <h2>Current focus</h2>
-        <ul class="list">
-          <li>RKHS/RKBS perspectives on optimization dynamics</li>
-          <li>Kernel methods in ML theory and applications</li>
-        </ul>
-      </div>
-
-      <div class="card section">
-        <h2>Quick navigation</h2>
-        <div class="item">
-          <div class="title"><a href="research.html">Research</a></div>
-          <div class="meta">Themes, projects, and publications.</div>
-        </div>
-
-        <div class="item">
-          <div class="title"><a href="teaching.html">Teaching</a></div>
-          <div class="meta">Teaching assistantships and course support.</div>
-        </div>
-
-        <hr class="sep"/>
-
-        <h2>Highlights</h2>
-        <ul class="list">
-          <li>Interested in spectral methods & preconditioning for kernel learning.</li>
-          <li>Focus on theory with practical implementation paths.</li>
-        </ul>
-      </div>
-    </div>
   </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div>© <span id="yr"></span> Bittu Kumar</div>
-      <div>Last updated: <span id="updated"></span></div>
-    </div>
-  </footer>
 
   <script>
     const now = new Date();
