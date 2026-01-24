@@ -1,3 +1,313 @@
-git add assets/style.css
-git commit -m "Switch to paper-maroon academic theme"
-git push
+/* =========================================================
+   BITTU KUMAR — Premium Academic Theme (Paper + Maroon)
+   Calm, serious, minimal. No flashy gradients.
+   ========================================================= */
+
+:root{
+  /* Core */
+  --ink: #111827;         /* near-black */
+  --muted: #4b5563;       /* slate */
+  --muted2: #6b7280;
+
+  /* Background + surfaces */
+  --bg: #f6f4ef;          /* warm paper */
+  --paper: #ffffff;       /* pure white cards */
+  --line: rgba(17,24,39,0.12);
+
+  /* Accent (deep maroon) */
+  --accent: #7a1f2b;
+  --accentSoft: rgba(122,31,43,0.10);
+
+  /* Shadows + rounding */
+  --shadow: 0 14px 38px rgba(17,24,39,0.08);
+  --shadow2: 0 8px 22px rgba(17,24,39,0.06);
+  --radius: 16px;
+  --max: 1000px;
+
+  /* Type */
+  --serif: ui-serif, Georgia, "Times New Roman", Times, serif;
+  --sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Helvetica Neue", sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+*{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; }
+
+body{
+  margin:0;
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.65;
+}
+
+a{ color: inherit; text-decoration:none; }
+a:hover{ color: var(--accent); }
+
+.container{
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 18px;
+}
+
+/* =========================
+   NAVBAR (paper strip)
+   ========================= */
+.nav{
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(246,244,239,0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+
+.nav-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap: 14px;
+  padding: 14px 0;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap: 10px;
+  font-weight: 900;
+  letter-spacing: .2px;
+  white-space: nowrap;
+}
+
+.brand-mark{
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--accent);
+  box-shadow: 0 0 0 6px rgba(122,31,43,0.10);
+}
+
+.nav-links{
+  display:flex;
+  flex-wrap:wrap;
+  gap: 8px;
+  justify-content:flex-end;
+}
+
+.nav-links a{
+  font-size: 14px;
+  color: var(--muted);
+  padding: 8px 11px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  transition: 0.15s ease;
+}
+
+.nav-links a:hover{
+  color: var(--ink);
+  border-color: var(--line);
+  background: rgba(17,24,39,0.03);
+}
+
+.nav-links a.active{
+  color: var(--ink);
+  border-color: rgba(122,31,43,0.25);
+  background: var(--accentSoft);
+}
+
+/* =========================
+   CARDS + TYPOGRAPHY
+   ========================= */
+main{ padding: 22px 0 64px; }
+
+.card{
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.card.soft{ box-shadow: var(--shadow2); }
+
+.head{
+  padding: 28px 24px;
+  margin-top: 22px;
+  border-left: 4px solid rgba(122,31,43,0.35);
+}
+
+h1{
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 42px;
+  letter-spacing: -0.8px;
+  line-height: 1.12;
+}
+
+.sub{
+  margin: 12px 0 0;
+  color: var(--muted);
+  max-width: 78ch;
+}
+
+/* =========================
+   GRID + SECTIONS
+   ========================= */
+.grid{
+  display:grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 14px;
+  margin-top: 14px;
+}
+@media(max-width: 920px){
+  .grid{ grid-template-columns: 1fr; }
+}
+
+.section{
+  padding: 22px 24px;
+  margin-top: 14px;
+}
+
+.section h2{
+  margin: 0 0 10px;
+  font-size: 18px;
+  letter-spacing: -0.2px;
+}
+
+.section p{ margin:0; color: var(--muted); }
+
+/* =========================
+   PROFILE
+   ========================= */
+.profile{
+  display:flex;
+  gap: 14px;
+  align-items:center;
+}
+
+.profile img{
+  width: 98px;
+  height: 98px;
+  border-radius: 18px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  background: rgba(17,24,39,.03);
+}
+
+/* =========================
+   BUTTONS (subtle, classy)
+   ========================= */
+.actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding: 10px 13px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: #ffffff;
+  font-weight: 800;
+  font-size: 14px;
+  transition: transform .12s ease, box-shadow .12s ease, border-color .12s ease;
+}
+
+.btn:hover{
+  transform: translateY(-1px);
+  box-shadow: 0 10px 22px rgba(17,24,39,.10);
+  border-color: rgba(122,31,43,0.30);
+}
+
+.btn.primary{
+  background: rgba(122,31,43,0.08);
+  border-color: rgba(122,31,43,0.25);
+}
+
+/* =========================
+   PILLS / TAGS (minimal)
+   ========================= */
+.kv{
+  display:flex;
+  gap: 10px;
+  flex-wrap:wrap;
+  margin-top: 12px;
+}
+
+.pill{
+  font-size: 12px;
+  color: var(--muted);
+  border: 1px solid rgba(17,24,39,0.10);
+  background: rgba(17,24,39,0.02);
+  padding: 6px 10px;
+  border-radius: 999px;
+}
+
+/* =========================
+   LISTS + ITEMS
+   ========================= */
+.list{
+  margin: 0;
+  padding-left: 18px;
+  color: var(--muted);
+}
+.list li{ margin: 8px 0; }
+
+.item{
+  padding: 14px;
+  border: 1px solid rgba(17,24,39,0.10);
+  border-radius: 14px;
+  background: rgba(17,24,39,0.015);
+}
+.item + .item{ margin-top: 10px; }
+.item .title{ font-weight: 950; }
+.item .meta{ color: var(--muted); font-size: 13px; margin-top: 2px; }
+
+hr.sep{
+  border:0;
+  border-top:1px solid rgba(17,24,39,0.10);
+  margin: 14px 0;
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+.footer{
+  border-top: 1px solid rgba(17,24,39,0.12);
+  background: rgba(246,244,239,0.92);
+  padding: 18px 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.footer-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap: 10px;
+  flex-wrap:wrap;
+}
+
+/* =========================
+   NOTES (optional)
+   ========================= */
+.note h1{ font-size: 36px; }
+.note h2{ margin-top: 18px; font-size: 18px; }
+.note pre{
+  font-family: var(--mono);
+  background: rgba(17,24,39,.04);
+  border: 1px solid rgba(17,24,39,0.12);
+  padding: 12px;
+  border-radius: 14px;
+  overflow:auto;
+}
+.note code{
+  font-family: var(--mono);
+  background: rgba(17,24,39,.04);
+  padding: 2px 6px;
+  border-radius: 8px;
+}
+
