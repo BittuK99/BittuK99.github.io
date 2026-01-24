@@ -25,71 +25,52 @@
   </header>
 
   <main class="container">
-    <!-- HERO HEADER (clean + premium) -->
-    <div class="card head">
-      <h1>Bittu Kumar</h1>
-      <p class="sub">Kernel methods · Optimization · Theoretical machine learning</p>
-    </div>
 
-    <!-- MAIN GRID -->
-    <div class="grid">
-      <!-- LEFT: Profile + About (Hero card) -->
-      <div class="card section">
-        <div class="profile">
-          <!-- Your image -->
-          <img src="assets/bittupic.jpeg" alt="Bittu Kumar photo" />
-          <div>
-            <div style="font-weight:950; font-size:16px;">Ph.D. Research Scholar</div>
-            <div style="color:var(--muted);">IIT Bombay · CMInDS</div>
-            <div style="color:var(--muted2); font-size:14px; margin-top:4px;">
-              bittu_kumar@iitb.ac.in
-            </div>
+    <!-- HERO: Name + photo in one place -->
+    <section class="card hero">
+      <div class="hero-grid">
+        <div class="hero-left">
+          <div class="hero-kicker">Ph.D. Research Scholar · IIT Bombay (CMInDS)</div>
+          <h1 class="hero-title">Bittu Kumar</h1>
+          <p class="hero-sub">
+            Kernel methods · Optimization · Theoretical machine learning
+          </p>
+
+          <div class="kv">
+            <span class="pill">Kernel methods in ML</span>
+            <span class="pill">RKHS / RKBS theory</span>
+            <span class="pill">Generalization & stability</span>
+          </div>
+
+          <div class="actions hero-actions">
+            <a class="btn primary" href="mailto:bittu_kumar@iitb.ac.in">Email</a>
+            <a class="btn" href="https://github.com/BittuK99" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn" href="#" title="Replace # with your CV link">CV</a>
+            <a class="btn" href="#" title="Replace # with your Google Scholar link">Scholar</a>
+          </div>
+
+          <div class="hero-meta">
+            <span class="meta-chip">bittu_kumar@iitb.ac.in</span>
           </div>
         </div>
 
-        <!-- Action buttons -->
-        <div class="actions">
-          <a class="btn primary" href="mailto:bittu_kumar@iitb.ac.in">Email</a>
-          <a class="btn" href="https://github.com/BittuK99" target="_blank" rel="noopener">GitHub</a>
-          <a class="btn" href="#" title="Replace # with your CV link">CV</a>
-          <a class="btn" href="#" title="Replace # with your Google Scholar link">Scholar</a>
+        <div class="hero-right">
+          <!-- Your image -->
+          <div class="photo-frame">
+            <img src="assets/bittupic.jpeg" alt="Bittu Kumar photo" />
+          </div>
         </div>
+      </div>
+    </section>
 
-        <!-- Research identity pills (moved here for better balance) -->
-        <div class="kv">
-          <span class="pill">Kernel methods in ML</span>
-          <span class="pill">RKHS / RKBS theory</span>
-          <span class="pill">Generalization & stability</span>
-        </div>
-
-        <hr class="sep"/>
-
-        <!-- About -->
+    <!-- BELOW HERO: About + quick blocks -->
+    <div class="grid">
+      <div class="card section">
         <h2>About</h2>
         <p>
           I work on kernel methods and optimization with an emphasis on theory that informs practice.
           I am interested in spectral structure, scalable approximations, and convergence/generalization guarantees.
         </p>
-
-        <!-- Optional: a subtle one-liner to add polish -->
-        <p style="margin-top:10px; color:var(--muted);">
-          I like results that are both <b style="color:var(--ink);">provable</b> and <b style="color:var(--ink);">implementable</b>.
-        </p>
-      </div>
-
-      <!-- RIGHT: Compact quick info panel -->
-      <div class="card section">
-        <h2>Highlights</h2>
-
-        <div class="item">
-          <div class="title">Focus</div>
-          <div class="meta">Kernel methods · optimization · theoretical ML</div>
-        </div>
-
-        <div class="item">
-          <div class="title">Interests</div>
-          <div class="meta">Spectral methods, preconditioning, stability/generalization</div>
-        </div>
 
         <hr class="sep"/>
 
@@ -98,13 +79,26 @@
           <li>RKHS/RKBS perspectives on optimization dynamics</li>
           <li>Kernel methods in ML theory and applications</li>
         </ul>
+      </div>
+
+      <div class="card section">
+        <h2>Quick navigation</h2>
+        <div class="item">
+          <div class="title"><a href="research.html">Research</a></div>
+          <div class="meta">Themes, projects, and publications.</div>
+        </div>
+
+        <div class="item">
+          <div class="title"><a href="teaching.html">Teaching</a></div>
+          <div class="meta">Teaching assistantships and course support.</div>
+        </div>
 
         <hr class="sep"/>
 
-        <h2>Quick links</h2>
+        <h2>Highlights</h2>
         <ul class="list">
-          <li><b><a href="research.html">Research</a></b> — themes, projects, publications</li>
-          <li><b><a href="teaching.html">Teaching</a></b> — TA work and course support</li>
+          <li>Interested in spectral methods & preconditioning for kernel learning.</li>
+          <li>Focus on theory with practical implementation paths.</li>
         </ul>
       </div>
     </div>
