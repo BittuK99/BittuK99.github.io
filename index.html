@@ -12,12 +12,14 @@
   <div class="layout">
 
     <aside class="sidebar">
-      <button class="brand" type="button" data-tab="about">Bittu Kumar</button>
+      <button class="brand" type="button" data-tab="home">Bittu Kumar</button>
 
       <nav class="tabs" aria-label="Primary">
-        <button class="tab active" type="button" data-tab="about">About</button>
+        <button class="tab active" type="button" data-tab="home">Home</button>
         <button class="tab" type="button" data-tab="research">Research</button>
         <button class="tab" type="button" data-tab="teaching">Teaching</button>
+        <button class="tab" type="button" data-tab="notes">Notes</button>
+        <button class="tab" type="button" data-tab="codes">Codes</button>
       </nav>
 
       <div class="sidebar-foot">
@@ -27,8 +29,8 @@
 
     <main class="content">
 
-      <!-- ===== About ===== -->
-      <section id="about" class="panel active">
+      <!-- ===== Home ===== -->
+      <section id="home" class="panel active">
         <div class="profile">
           <div class="photo">
             <img src="assets/bittupic.jpeg" alt="Bittu Kumar photo" />
@@ -48,6 +50,8 @@
 
             <div class="linkrow">
               <a href="https://github.com/BittuK99" target="_blank" rel="noopener">GitHub</a>
+              <span class="dot">&middot;</span>
+              <a href="#" title="Add LinkedIn link">LinkedIn</a>
               <span class="dot">&middot;</span>
               <a href="#" title="Add CV link">CV</a>
               <span class="dot">&middot;</span>
@@ -127,11 +131,22 @@
           <li><span class="course-code">DS 602</span> Mathematics of Deep Learning</li>
           <li><span class="course-code">CS 6007</span> Multi-Agent Machine Learning</li>
         </ul>
+      </section>
 
-        <hr class="sep" />
+      <!-- ===== Notes ===== -->
+      <section id="notes" class="panel">
+        <h1 class="panel-title">Notes</h1>
+        <p class="panel-sub">Write-ups and lecture notes, posted as they're ready.</p>
 
-        <h3 class="subsection-title">Notes</h3>
         <p class="muted-note">Notes on operator theory, transform calculus, and related topics will be posted here.</p>
+      </section>
+
+      <!-- ===== Codes ===== -->
+      <section id="codes" class="panel">
+        <h1 class="panel-title">Codes</h1>
+        <p class="panel-sub">Code and implementations accompanying research and coursework.</p>
+
+        <p class="muted-note">Nothing listed yet &mdash; in the meantime, see my <a href="https://github.com/BittuK99" target="_blank" rel="noopener">GitHub</a>.</p>
       </section>
 
     </main>
@@ -150,12 +165,12 @@
     document.getElementById("updated").textContent =
       now.toLocaleDateString(undefined, { year: "numeric", month: "short" });
 
-    const validTabs = ["about", "research", "teaching"];
+    const validTabs = ["home", "research", "teaching", "notes", "codes"];
     const tabs = document.querySelectorAll(".tab, .brand[data-tab]");
     const panels = document.querySelectorAll(".panel");
 
     function activate(name, push) {
-      if (!validTabs.includes(name)) name = "about";
+      if (!validTabs.includes(name)) name = "home";
       document.querySelectorAll(".tab").forEach((t) => t.classList.toggle("active", t.dataset.tab === name));
       panels.forEach((p) => p.classList.toggle("active", p.id === name));
       if (push) history.replaceState(null, "", "#" + name);

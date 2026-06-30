@@ -11,7 +11,7 @@
   --bg: #eef2f8;
   --bg2: #f7f9fc;
   --sidebar-w: 230px;
-  --max: 700px;
+  --max: 880px;
 
   --serif: ui-serif, Georgia, "Times New Roman", Times, serif;
   --sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Helvetica Neue", sans-serif;
@@ -115,10 +115,10 @@ a:hover{ text-decoration: underline; }
 .content{
   flex: 1;
   min-width: 0;
-  padding: 56px 56px 70px;
+  padding: 64px clamp(28px, 5vw, 72px) 80px;
 }
 
-.panel{ display: none; max-width: var(--max); }
+.panel{ display: none; max-width: var(--max); margin: 0 auto; }
 .panel.active{ display: block; }
 
 @media(max-width: 860px){
@@ -143,9 +143,9 @@ a:hover{ text-decoration: underline; }
 
   .tabs{
     flex-direction: row;
-    overflow-x: auto;
+    flex-wrap: wrap;
     gap: 2px;
-    padding: 0 18px;
+    padding: 0 14px;
   }
 
   .tab{
@@ -153,6 +153,7 @@ a:hover{ text-decoration: underline; }
     border-left: 0;
     border-bottom: 3px solid transparent;
     border-radius: 8px 8px 0 0;
+    padding: 8px 10px;
   }
 
   .tab.active{ border-left-color: transparent; border-bottom-color: var(--ink); }
@@ -384,7 +385,7 @@ p{
 /* ===== Footer ===== */
 .footer{
   border-top: 1px solid var(--line);
-  padding: 18px 56px;
+  padding: 18px clamp(28px, 5vw, 72px);
   color: var(--muted2);
   font-size: 13px;
   margin-left: var(--sidebar-w);
@@ -396,6 +397,8 @@ p{
   justify-content:space-between;
   flex-wrap:wrap;
   gap: 10px;
+  max-width: var(--max);
+  margin: 0 auto;
 }
 
 @media(max-width: 860px){
