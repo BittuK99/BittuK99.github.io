@@ -4,6 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Bittu Kumar</title>
+  <meta name="description" content="Bittu Kumar — Ph.D. Research Scholar, IIT Bombay (C-MInDS). Kernel methods, optimization, theoretical machine learning." />
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 
@@ -11,74 +12,114 @@
   <header class="nav">
     <div class="container">
       <div class="nav-inner">
-        <div class="brand">Bittu Kumar</div>
+        <a class="brand" href="#top">Bittu Kumar</a>
         <nav class="nav-links" aria-label="Primary">
-          <a class="active" href="index.html">Home</a>
-          <a href="research.html">Research</a>
-          <a href="teaching.html">Teaching</a>
+          <a href="#about" data-section="about">About</a>
+          <a href="#research" data-section="research">Research</a>
+          <a href="#teaching" data-section="teaching">Teaching</a>
         </nav>
       </div>
     </div>
   </header>
 
-  <main class="container page">
-    <h1>Bittu Kumar</h1>
-    <div class="subtitle">Kernel Methods · Optimization · Theoretical Machine Learning</div>
+  <main class="container page" id="top">
 
-    <div class="profile">
-      <div class="photo">
-        <!-- Put your photo here -->
-        <img src="assets/bittupic.jpeg" alt="Bittu Kumar photo" />
+    <!-- ===== Hero / About ===== -->
+    <section id="about" class="section hero">
+      <div class="profile">
+        <div class="photo">
+          <img src="assets/bittupic.jpeg" alt="Bittu Kumar photo" />
+        </div>
+
+        <div class="profile-main">
+          <h1>Bittu Kumar</h1>
+          <div class="subtitle">Kernel Methods &middot; Optimization &middot; Theoretical Machine Learning</div>
+
+          <div class="role">
+            Ph.D. Research Scholar &mdash; IIT Bombay &middot; C-MInDS
+          </div>
+
+          <div class="contact">
+            <a href="mailto:bittu_kumar@iitb.ac.in">bittu_kumar@iitb.ac.in</a>
+          </div>
+
+          <div class="linkrow">
+            <a href="https://github.com/BittuK99" target="_blank" rel="noopener">GitHub</a>
+            <span class="dot">&middot;</span>
+            <a href="#" title="Add CV link">CV</a>
+            <span class="dot">&middot;</span>
+            <a href="#" title="Add Google Scholar link">Scholar</a>
+          </div>
+
+          <p class="lede">
+            I work on kernel methods and optimization with an emphasis on theory that informs
+            practice &mdash; spectral structure, scalable approximations, and convergence and
+            generalization guarantees.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="sep" />
+
+    <!-- ===== Research ===== -->
+    <section id="research" class="section">
+      <div class="kicker">Research</div>
+      <h2 class="section-title">Themes &amp; publications</h2>
+
+      <div class="grid-2">
+        <div class="item">
+          <div class="item-title">Kernel methods &amp; representation</div>
+          <p class="item-body">RKHS/RKBS viewpoints on inductive bias, interpolation, and functional-analytic structure.</p>
+        </div>
+        <div class="item">
+          <div class="item-title">Optimization for learning</div>
+          <p class="item-body">First-order methods, rates, preconditioning, and how geometry shapes convergence.</p>
+        </div>
+        <div class="item">
+          <div class="item-title">Scalable kernel learning</div>
+          <p class="item-body">Nystr&ouml;m, sketching, and Lanczos-style approximations and their effect on conditioning.</p>
+        </div>
+        <div class="item">
+          <div class="item-title">Learning theory</div>
+          <p class="item-body">Generalization, stability, implicit regularization, and algorithm-dependent guarantees.</p>
+        </div>
       </div>
 
-      <div class="profile-main">
-        <div class="role">
-          Ph.D. Research Scholar <br/>
-          IIT Bombay · C-MInDS
-        </div>
-
-        <div class="contact">
-          Email: <a href="mailto:bittu_kumar@iitb.ac.in"><b>bittu_kumar@iitb.ac.in</b></a>
-        </div>
-
-        <!-- Simple link style like Parthe -->
-        <div class="linkrow">
-          <a href="https://github.com/BittuK99" target="_blank" rel="noopener">GitHub</a>
-          <span class="dot">·</span>
-          <a href="#" title="Add CV link later">CV</a>
-          <span class="dot">·</span>
-          <a href="#" title="Add Google Scholar link later">Scholar</a>
-        </div>
-
-        <hr class="sep" />
-
-        <h2>About</h2>
-        <p>
-          I work on kernel methods and optimization with an emphasis on theory that informs practice.
-          My interests include spectral structure, scalable approximations, and convergence/generalization guarantees.
-        </p>
-
-        <h2>Current focus</h2>
-        <ul>
-          <li>RKHS/RKBS perspectives on optimization dynamics</li>
-          <li>Kernel methods in ML theory and applications</li>
-          <li>Preconditioning and spectral methods for scalable kernel learning</li>
-        </ul>
-
-        <hr class="sep" />
-
-        <h2>Navigate</h2>
-        <ul>
-          <li><b><a href="research.html">Research</a></b> — themes, projects, publications</li>
-          <li><b><a href="teaching.html">Teaching</a></b> — TA work and course support</li>
-        </ul>
+      <div class="badges">
+        <span class="badge">Nystr&ouml;m</span>
+        <span class="badge">Preconditioning</span>
+        <span class="badge">Spectral analysis</span>
+        <span class="badge">Generalization</span>
       </div>
-    </div>
+
+      <h3 class="subsection-title">Publications</h3>
+      <p class="muted-note">No publications listed yet &mdash; this section will be updated as work is completed.</p>
+    </section>
+
+    <hr class="sep" />
+
+    <!-- ===== Teaching ===== -->
+    <section id="teaching" class="section">
+      <div class="kicker">Teaching</div>
+      <h2 class="section-title">Teaching assistantships</h2>
+      <p class="lede-sm">I have supported coursework in optimization and machine learning through teaching assistantships.</p>
+
+      <ul class="course-list">
+        <li><span class="course-code">SC 653</span> Optimization for Large Scale Machine Learning</li>
+        <li><span class="course-code">DS 602</span> Mathematics of Deep Learning</li>
+        <li><span class="course-code">CS 6007</span> Multi-Agent Machine Learning</li>
+      </ul>
+
+      <h3 class="subsection-title">Notes</h3>
+      <p class="muted-note">Notes on operator theory, transform calculus, and related topics will be posted here.</p>
+    </section>
+
   </main>
 
   <footer class="footer">
     <div class="container footer-inner">
-      <div>© <span id="yr"></span> Bittu Kumar</div>
+      <div>&copy; <span id="yr"></span> Bittu Kumar</div>
       <div>Last updated: <span id="updated"></span></div>
     </div>
   </footer>
@@ -87,7 +128,21 @@
     const now = new Date();
     document.getElementById("yr").textContent = now.getFullYear();
     document.getElementById("updated").textContent =
-      now.toLocaleDateString(undefined, { year:"numeric", month:"short" });
+      now.toLocaleDateString(undefined, { year: "numeric", month: "short" });
+
+    const links = document.querySelectorAll(".nav-links a[data-section]");
+    const sections = Array.from(links, (a) => document.getElementById(a.dataset.section));
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          links.forEach((a) => a.classList.toggle("active", a.dataset.section === entry.target.id));
+        });
+      },
+      { rootMargin: "-45% 0px -50% 0px" }
+    );
+    sections.forEach((s) => s && observer.observe(s));
   </script>
 </body>
 </html>
